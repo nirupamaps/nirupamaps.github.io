@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Your project title"
+title: "Bidding Generation Tool"
 description: "A short summary shown on the project card."
 importance: 1
 category: work
