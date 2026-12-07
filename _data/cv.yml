@@ -41,9 +41,20 @@
       institution: Black & Veatch
       year: May 2023 - August 2023
 
+<<<<<<< HEAD
     - title: Advanced Analytics Intern
       institution: PJM Interconnection
       year: June 2026 - August 2026
+=======
+    - title: Professor of Theoretical Physics
+      institution: Karl-Ferdinand University, Prague, Czechoslovakia
+      year: 1911 - 1917
+      description:
+
+    - title: Associate Professor of Theoretical Physics
+      institution: University of Zurich, Zurich, Switzerland
+      year: 1909 - 1911
+>>>>>>> parent of e626bd7 (Update cv.yml)
 
 - title: Open Source Projects
   type: time_table
