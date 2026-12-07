@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I have been selected as a 2026 Principled Engineering Graduate Fellows for the Fulton Schools of Engineering!
+I have been selected as a 2026 Principled Engineering Graduate Fellows for the Fulton Schools of Engineering! The program covers PI pillars through Fall 2026 with a showcase in December.
